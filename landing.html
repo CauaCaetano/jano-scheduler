@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jano: the appointment book for solo pros</title>
+<meta name="description" content="Jano is a mobile-first appointment book for solo service pros and small teams. Your day on a clock, one-tap WhatsApp reminders, deposits, client history and month-end billing. Works offline. Export your data any time.">
+<link rel="icon" href="icone-192.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #221d1a; --stone: #efe6d6; --stone-2: #f6f0e4; --line: #d8cab2; --red: #a2402e; --red-d: #842f21; --bronze: #9a7b4f; --muted: #6e6356; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--stone); color: var(--ink); font: 17px/1.6 'Outfit', system-ui, sans-serif; }
+  a { color: var(--red); }
+  .wrap { width: min(1080px, 92vw); margin: 0 auto; }
+  header.nav { position: sticky; top: 0; z-index: 5; background: rgba(239, 230, 214, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+  .logo { display: flex; align-items: center; gap: 10px; font: 700 1.3rem 'Cinzel', Georgia, serif; letter-spacing: .06em; color: var(--ink); text-decoration: none; }
+  .logo img { width: 34px; height: 34px; }
+  nav a.l { margin-right: 18px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: .95rem; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 700; background: transparent; }
+  .btn.main { background: var(--red); border-color: var(--red); color: #fbf6ec; }
+  .btn.main:hover { background: var(--red-d); }
+  .hero { padding: 72px 0 56px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .eyebrow { display: inline-block; border: 1px solid var(--bronze); color: #7a5f39; font-size: .82rem; font-weight: 600; padding: 3px 14px; border-radius: 999px; }
+  h1 { font: 700 clamp(2.1rem, 5vw, 3.3rem)/1.1 'Cinzel', Georgia, serif; letter-spacing: .01em; margin: 16px 0 14px; }
+  .lead { font-size: 1.15rem; color: #4a4038; margin: 0 0 24px; max-width: 34em; }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fine { font-size: .88rem; color: var(--muted); margin-top: 14px; }
+  .phone { aspect-ratio: 9 / 18; max-width: 300px; margin: 0 auto; border-radius: 40px; border: 8px solid var(--ink); background: var(--stone-2); display: grid; place-items: center; text-align: center; color: var(--muted); padding: 24px; box-shadow: 0 30px 60px -30px rgba(34, 29, 26, .6); }
+  section.block { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font: 700 clamp(1.5rem, 3.4vw, 2.1rem)/1.2 'Cinzel', Georgia, serif; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 28px; max-width: 40em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: var(--stone-2); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font: 600 1.05rem 'Outfit', sans-serif; }
+  .card p { margin: 0; color: #4a4038; font-size: .97rem; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+  .shot { aspect-ratio: 9 / 16; border: 2px dashed var(--bronze); border-radius: 18px; display: grid; place-items: center; text-align: center; color: var(--muted); padding: 16px; font-size: .92rem; background: rgba(246, 240, 228, .6); }
+  .price { background: var(--ink); color: var(--stone); border-radius: 20px; padding: 36px; display: grid; gap: 14px; justify-items: start; }
+  .price h2 { color: var(--stone); }
+  .price p { margin: 0; color: #d7cbb6; }
+  .price .btn.main { border-color: var(--bronze); }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; }
+  details p { margin: 8px 0 0; color: #4a4038; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding-top: 40px; } nav a.l { display: none; } }
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/jano-simbolo-96.webp" alt="" width="34" height="34">JANO</a>
+  <nav><a class="l" href="#features">Features</a><a class="l" href="#screens">Screenshots</a><a class="l" href="#faq">FAQ</a><a class="btn main" href="#" data-todo="checkout">Get lifetime access</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <span class="eyebrow">For solo pros and small teams</span>
+    <h1>Your whole appointment book in your pocket.</h1>
+    <p class="lead">Jano shows your day on a clock, opens a ready-to-send WhatsApp message in one tap, and helps you cut no-shows with deposits. Built for stylists, trainers, therapists, tutors, coaches and anyone who works by appointment.</p>
+    <div class="cta"><a class="btn main" href="#" data-todo="checkout">Get lifetime access</a><a class="btn" href="app.html">Try the app</a></div>
+    <p class="fine">One payment, yours for life. Works offline. Export your data any time.</p>
+  </div>
+  <div class="phone" aria-label="Screenshot placeholder">Hero screenshot<br>(Today screen, 1080 x 2160)</div>
+</div>
+
+<section class="block" id="features"><div class="wrap">
+  <h2>Everything you need between clients</h2>
+  <p class="sub">No desk, no front office. Jano is designed for the person holding the phone.</p>
+  <div class="grid">
+    <div class="card"><h3>Your day on a clock</h3><p>See every appointment as an arc, who is next and how many minutes are left in the current session.</p></div>
+    <div class="card"><h3>One-tap WhatsApp messages</h3><p>Booking confirmations, tomorrow's reminders, win-back nudges, birthdays and bills. Pre-written, fully editable, sent from your own number.</p></div>
+    <div class="card"><h3>Deposits against no-shows</h3><p>Ask for a deposit on bigger visits and paste your own PayPal, Stripe or bank payment link. Jano never touches your money.</p></div>
+    <div class="card"><h3>Client history</h3><p>Past visits, upcoming bookings, no-shows, notes, birthdays and the usual price, in one profile.</p></div>
+    <div class="card"><h3>Recurring appointments</h3><p>Book regulars every week or every two weeks, on as many weekdays as you like, for weeks or months ahead.</p></div>
+    <div class="card"><h3>Waitlist</h3><p>When someone cancels, offer the freed slot to the people waiting with a single tap.</p></div>
+    <div class="card"><h3>Month-end billing</h3><p>For clients who pay monthly: Jano adds up their visits, tracks partial payments and sends the bill.</p></div>
+    <div class="card"><h3>Reports</h3><p>Revenue by day, month and year, your average ticket, and exactly what no-shows cost you.</p></div>
+    <div class="card"><h3>Your region, your format</h3><p>Choose your currency, date format, 12 or 24-hour clock and first day of the week. International phone numbers work everywhere.</p></div>
+    <div class="card"><h3>Works offline</h3><p>Install it on Android or iPhone from your browser. Your data stays on your device.</p></div>
+    <div class="card"><h3>Export anytime</h3><p>Download everything as JSON, or clients and appointments as CSV. You own your data.</p></div>
+    <div class="card"><h3>Your look</h3><p>Your photo or logo, your business name and six color schemes.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="screens"><div class="wrap">
+  <h2>See it in action</h2>
+  <p class="sub">Screenshots coming soon. Try the live app in the meantime.</p>
+  <div class="shots">
+    <div class="shot">Screenshot 1<br>Today clock</div>
+    <div class="shot">Screenshot 2<br>New appointment</div>
+    <div class="shot">Screenshot 3<br>Client profile</div>
+    <div class="shot">Screenshot 4<br>Month-end billing</div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="price">
+    <h2>Pay once. Use it for life.</h2>
+    <p>Lifetime access, all future updates included. 60-day money-back guarantee.</p>
+    <a class="btn main" href="#" data-todo="checkout">Get lifetime access</a>
+  </div>
+</div></section>
+
+<section class="block" id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <p class="sub">Short, honest answers.</p>
+  <details><summary>Is this a mobile app?</summary><p>It is a web app you install from your browser to your home screen (Android and iPhone). It also runs on any computer.</p></details>
+  <details><summary>Does Jano send WhatsApp messages by itself?</summary><p>No. Jano prepares the message and opens WhatsApp with it ready. You tap send. That means no WhatsApp Business API fees and no risk to your number.</p></details>
+  <details><summary>Can clients pay deposits inside Jano?</summary><p>Jano does not process payments. You paste your own payment link (PayPal, Stripe, Wise, a bank page) and Jano includes it in your messages.</p></details>
+  <details><summary>Where is my data stored?</summary><p>On your own device, in your browser. There is no account and no tracking. Because it is stored locally, please download a backup now and then from Settings, Your data.</p></details>
+  <details><summary>Can I export my data?</summary><p>Yes, any time: everything as JSON, or clients and appointments as CSV files. You can also restore from a JSON backup.</p></details>
+  <details><summary>Does it work offline?</summary><p>Yes. Once installed, Jano opens and works without a connection.</p></details>
+  <details><summary>Which currencies and phone numbers are supported?</summary><p>Any of the listed currencies, with dates and times formatted for your region and a 12 or 24-hour clock. Phone numbers use the international format, so WhatsApp links work in any country.</p></details>
+  <details><summary>Is there a public booking page for my clients?</summary><p>Not in this version. You can copy your open times into any chat in one tap. A hosted booking page is on the roadmap.</p></details>
+  <details><summary>Does it connect to Google Calendar or send SMS?</summary><p>Not yet. Jano uses WhatsApp for reminders.</p></details>
+  <details><summary>How does support work?</summary><p>Written support only, by email, in English.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">Jano. Made for people who work by appointment. <a href="app.html">Open the app</a></div></footer>
+<script>
+  // TODO(AppSumo): replace the "#" href of every [data-todo="checkout"] button with the real deal / checkout URL.
+</script>
+</body>
+</html>

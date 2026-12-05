@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jano · appointments, simply</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e6dac6">
+<link rel="icon" href="icone-192.png" type="image/png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jano">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="jano.css">
+<script>try{var d=JSON.parse(localStorage.getItem("jano-en-v1")||"null");if(d&&d.settings&&d.settings.theme)document.documentElement.dataset.tema=d.settings.theme}catch(e){}</script>
+</head>
+<body>
+<header class="topo">
+  <a class="quem" href="#settings" aria-label="Your brand in the app (change photo, name and color)"><span class="ini" id="iniciais" aria-hidden="true">J</span><div><b id="nome-studio">Jano</b><small id="nome-pro"></small></div></a>
+  <div class="topo-bts"><button type="button" class="topo-bt" data-acao="como" aria-label="How to use this screen" title="How to use this screen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><path d="M12 16.8v.2"/></svg></button><a class="topo-bt" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.7 7.7 0 0 0-2.6-1.5L14.2 2.5h-4l-.4 2.5a7.7 7.7 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-.9a7.7 7.7 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.7 7.7 0 0 0 2.6-1.5l2.3.9 2-3.4z"/></svg></a></div>
+</header>
+<main id="tela" tabindex="-1"></main>
+<nav class="pilula" aria-label="App sections">
+  <a href="#today" data-aba="dia">Today</a>
+  <a href="#clients" data-aba="clientes">Clients</a>
+  <a href="#new" data-aba="novo" class="mais-um" aria-label="New appointment">+</a>
+  <a href="#share" data-aba="share">Share</a>
+  <a href="#more" data-aba="mais">More</a>
+</nav>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">Jano needs JavaScript to run.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
