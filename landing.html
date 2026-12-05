@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jano: the appointment book for solo pros</title>
 <meta name="description" content="Jano is a mobile-first appointment book for solo service pros and small teams. Your day on a clock, one-tap WhatsApp reminders, deposits, client history and month-end billing. Works offline. Export your data any time.">
+<link rel="canonical" href="https://cauacaetano.github.io/jano-scheduler/landing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jano">
+<meta property="og:title" content="Jano: the appointment book for solo pros">
+<meta property="og:description" content="Your day on a clock, one-tap WhatsApp reminders, deposits, client history and month-end billing. Free while in beta. Works offline.">
+<meta property="og:url" content="https://cauacaetano.github.io/jano-scheduler/landing.html">
+<meta property="og:image" content="https://cauacaetano.github.io/jano-scheduler/img/shots/today.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cauacaetano.github.io/jano-scheduler/img/shots/today.webp">
 <link rel="icon" href="icone-192.png" type="image/png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -28,7 +37,7 @@
   .lead { font-size: 1.15rem; color: #4a4038; margin: 0 0 24px; max-width: 34em; }
   .cta { display: flex; gap: 12px; flex-wrap: wrap; }
   .fine { font-size: .88rem; color: var(--muted); margin-top: 14px; }
-  .phone { aspect-ratio: 9 / 18; max-width: 300px; margin: 0 auto; border-radius: 40px; border: 8px solid var(--ink); background: var(--stone-2); display: grid; place-items: center; text-align: center; color: var(--muted); padding: 24px; box-shadow: 0 30px 60px -30px rgba(34, 29, 26, .6); }
+  .phone { max-width: 300px; margin: 0 auto; border-radius: 40px; border: 8px solid var(--ink); background: var(--stone-2); overflow: hidden; line-height: 0; box-shadow: 0 30px 60px -30px rgba(34, 29, 26, .6); }
   section.block { padding: 56px 0; border-top: 1px solid var(--line); }
   h2 { font: 700 clamp(1.5rem, 3.4vw, 2.1rem)/1.2 'Cinzel', Georgia, serif; margin: 0 0 8px; }
   .sub { color: var(--muted); margin: 0 0 28px; max-width: 40em; }
@@ -36,8 +45,11 @@
   .card { background: var(--stone-2); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
   .card h3 { margin: 0 0 6px; font: 600 1.05rem 'Outfit', sans-serif; }
   .card p { margin: 0; color: #4a4038; font-size: .97rem; }
-  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
-  .shot { aspect-ratio: 9 / 16; border: 2px dashed var(--bronze); border-radius: 18px; display: grid; place-items: center; text-align: center; color: var(--muted); padding: 16px; font-size: .92rem; background: rgba(246, 240, 228, .6); }
+  .phone img, .shot img { display: block; width: 100%; height: auto; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; }
+  .shot { margin: 0; }
+  .shot .frame { border: 5px solid var(--ink); border-radius: 26px; overflow: hidden; line-height: 0; background: var(--stone-2); box-shadow: 0 18px 36px -24px rgba(34, 29, 26, .55); }
+  .shot figcaption { margin-top: 10px; text-align: center; color: var(--muted); font-size: .92rem; }
   .price { background: var(--ink); color: var(--stone); border-radius: 20px; padding: 36px; display: grid; gap: 14px; justify-items: start; }
   .price h2 { color: var(--stone); }
   .price p { margin: 0; color: #d7cbb6; }
@@ -52,7 +64,7 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top"><img src="img/jano-simbolo-96.webp" alt="" width="34" height="34">JANO</a>
-  <nav><a class="l" href="#features">Features</a><a class="l" href="#screens">Screenshots</a><a class="l" href="#faq">FAQ</a><a class="btn main" href="#" data-todo="checkout">Get lifetime access</a></nav>
+  <nav><a class="l" href="#features">Features</a><a class="l" href="#screens">Screenshots</a><a class="l" href="#faq">FAQ</a><a class="btn main" href="app.html">Try the app free</a></nav>
 </div></header>
 
 <main id="top">
@@ -61,10 +73,10 @@
     <span class="eyebrow">For solo pros and small teams</span>
     <h1>Your whole appointment book in your pocket.</h1>
     <p class="lead">Jano shows your day on a clock, opens a ready-to-send WhatsApp message in one tap, and helps you cut no-shows with deposits. Built for stylists, trainers, therapists, tutors, coaches and anyone who works by appointment.</p>
-    <div class="cta"><a class="btn main" href="#" data-todo="checkout">Get lifetime access</a><a class="btn" href="app.html">Try the app</a></div>
-    <p class="fine">One payment, yours for life. Works offline. Export your data any time.</p>
+    <div class="cta"><a class="btn main" href="app.html">Try the app free</a><a class="btn" href="#features">See features</a></div>
+    <p class="fine">Free while in beta. No account needed. Works offline. Export your data any time.</p>
   </div>
-  <div class="phone" aria-label="Screenshot placeholder">Hero screenshot<br>(Today screen, 1080 x 2160)</div>
+  <div class="phone"><img src="img/shots/today.webp" width="780" height="1688" alt="Jano Today screen: your day as a clock with the next appointment, today's total and a birthday reminder" fetchpriority="high"></div>
 </div>
 
 <section class="block" id="features"><div class="wrap">
@@ -88,26 +100,28 @@
 
 <section class="block" id="screens"><div class="wrap">
   <h2>See it in action</h2>
-  <p class="sub">Screenshots coming soon. Try the live app in the meantime.</p>
+  <p class="sub">Real screens from the app, shown with sample data. Or open the live app and click around.</p>
   <div class="shots">
-    <div class="shot">Screenshot 1<br>Today clock</div>
-    <div class="shot">Screenshot 2<br>New appointment</div>
-    <div class="shot">Screenshot 3<br>Client profile</div>
-    <div class="shot">Screenshot 4<br>Month-end billing</div>
+    <figure class="shot"><div class="frame"><img src="img/shots/today.webp" width="780" height="1688" alt="Jano Today screen with the day shown as a clock" loading="lazy"></div><figcaption>Today clock</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shots/new-appointment.webp" width="780" height="1688" alt="New appointment form: pick a service, a client, a day and a time" loading="lazy"></div><figcaption>New appointment</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shots/client-profile.webp" width="780" height="1688" alt="Client profile with past visits, upcoming bookings and total spent" loading="lazy"></div><figcaption>Client profile</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shots/month-end-billing.webp" width="780" height="1688" alt="Month-end billing with amounts due and a send-bill-on-WhatsApp button" loading="lazy"></div><figcaption>Month-end billing</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shots/share.webp" width="780" height="1688" alt="Share screen with booking requests and your open times ready to send on WhatsApp" loading="lazy"></div><figcaption>Share open times</figcaption></figure>
   </div>
 </div></section>
 
 <section class="block"><div class="wrap">
   <div class="price">
-    <h2>Pay once. Use it for life.</h2>
-    <p>Lifetime access, all future updates included. 60-day money-back guarantee.</p>
-    <a class="btn main" href="#" data-todo="checkout">Get lifetime access</a>
+    <h2>Free while in beta.</h2>
+    <p>Use every feature at no cost. Your data stays on your device, there is no account to create, and you can export everything any time. A paid lifetime plan may come later, and people who join during the beta will get a discount.</p>
+    <a class="btn main" href="app.html">Try the app free</a>
   </div>
 </div></section>
 
 <section class="block" id="faq"><div class="wrap">
   <h2>Questions</h2>
   <p class="sub">Short, honest answers.</p>
+  <details><summary>Is Jano really free?</summary><p>Yes, while it is in beta. There is no checkout and no account. A paid lifetime plan may come later; people who join during the beta will get a discount.</p></details>
   <details><summary>Is this a mobile app?</summary><p>It is a web app you install from your browser to your home screen (Android and iPhone). It also runs on any computer.</p></details>
   <details><summary>Does Jano send WhatsApp messages by itself?</summary><p>No. Jano prepares the message and opens WhatsApp with it ready. You tap send. That means no WhatsApp Business API fees and no risk to your number.</p></details>
   <details><summary>Can clients pay deposits inside Jano?</summary><p>Jano does not process payments. You paste your own payment link (PayPal, Stripe, Wise, a bank page) and Jano includes it in your messages.</p></details>
@@ -123,7 +137,7 @@
 
 <footer><div class="wrap">Jano. Made for people who work by appointment. <a href="app.html">Open the app</a></div></footer>
 <script>
-  // TODO(AppSumo): replace the "#" href of every [data-todo="checkout"] button with the real deal / checkout URL.
+  // TODO(AppSumo): the "Try the app free" buttons (nav, hero, price block) currently point to app.html because this is a free beta with no checkout. When the AppSumo deal exists, switch them back to "Get lifetime access" with data-todo="checkout" and the real deal / checkout URL, and restore the price block.
 </script>
 </body>
 </html>
